@@ -1,0 +1,48 @@
+name: Fehler melden
+description: Etwas in MiNi Player für Windows funktioniert nicht wie erwartet.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Diese Meldung ist öffentlich.** Bitte keine IPTV-Zugangsdaten posten: keine Server-URLs, Benutzernamen, Passwörter oder Stream-Links, auch nicht in Screenshots.
+  - type: input
+    id: version
+    attributes:
+      label: Version von MiNi Player
+      description: Zu finden unter Einstellungen → Über MiNi Player.
+      placeholder: z. B. 0.4.6
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows-Version
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Was ist passiert?
+      description: Was hast du erwartet, und was ist stattdessen passiert? Fehlermeldungen bitte ohne Zugangsdaten angeben.
+    validations:
+      required: true
+  - type: textarea
+    id: schritte
+    attributes:
+      label: Wie lässt sich der Fehler nachstellen?
+      placeholder: |
+        1. Live-TV öffnen
+        2. ...
+    validations:
+      required: true
+  - type: checkboxes
+    id: datenschutz
+    attributes:
+      label: Datenschutz
+      options:
+        - label: Meine Meldung und meine Screenshots enthalten keine Zugangsdaten, Server-URLs oder Stream-Links.
+          required: true

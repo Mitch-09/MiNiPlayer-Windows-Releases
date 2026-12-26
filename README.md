@@ -4,6 +4,18 @@ Dieses öffentliche Repository dient ausschließlich der Verteilung freigegebene
 
 **Aktuelle Version:** [Neuestes Release herunterladen](https://github.com/Mitch-09/MiNiPlayer-Windows-Releases/releases/latest). Alle bisherigen Versionen stehen unter [Releases](https://github.com/Mitch-09/MiNiPlayer-Windows-Releases/releases).
 
+## Funktionen
+
+MiNi Player ist ein Player für deine eigene IPTV-Quelle (Xtream-Zugang mit Server-URL, Benutzername und Passwort).
+
+- **Live-TV:** Senderliste, Favoriten und Programmübersicht (EPG), auf Wunsch mit eigener XMLTV-URL
+- **Filme und Serien:** Kataloge mit Beschreibung, Laufzeit und Trailern, soweit deine Quelle sie liefert
+- **Weiterschauen:** angefangene Titel fortsetzen oder von vorn starten
+- **Startseite:** Empfehlungen, Lieblingssender und zuletzt Gesehenes auf einen Blick
+- **Updates:** direkt in der App
+
+Was sich in den einzelnen Versionen geändert hat, steht unter [Releases](https://github.com/Mitch-09/MiNiPlayer-Windows-Releases/releases).
+
 ## Installation unter Windows 10 / 11 (x64)
 
 - Ausschließlich die Datei `MiNiPlayer-Setup-<version>-x64.exe` aus einem veröffentlichten Release verwenden.
@@ -27,5 +39,17 @@ Dieses öffentliche Repository dient ausschließlich der Verteilung freigegebene
 3. Den Wert hinter `Hash` mit der Zeile vergleichen, die in `SHA256SUMS` vor dem Namen des Installers steht. Groß- und Kleinschreibung spielt keine Rolle.
 
 Stimmen die Werte nicht überein, den Installer **nicht starten**, sondern löschen und beide Dateien erneut herunterladen. Eine passende Prüfsumme zeigt, dass die Datei vollständig und unverändert heruntergeladen wurde. Sie ersetzt keine digitale Signatur.
+
+## Deinstallation
+
+1. MiNi Player beenden.
+2. **Windows-Einstellungen → Apps → Installierte Apps** öffnen (Windows 10: **Apps & Features**), MiNi Player auswählen und **Deinstallieren** klicken.
+3. Sollen auch Einstellungen, Cache und gespeicherte Zugangsdaten weg, den Ordner `%LOCALAPPDATA%\MiNiPlayer` löschen, falls er noch vorhanden ist. Das lässt sich nicht rückgängig machen.
+
+## Fehler melden
+
+Fehler bitte über das [Fehlerformular](https://github.com/Mitch-09/MiNiPlayer-Windows-Releases/issues/new?template=fehler.yml) melden (GitHub-Konto erforderlich).
+
+**Achtung:** Meldungen sind öffentlich. Keine Server-URLs, Benutzernamen, Passwörter oder Stream-Links posten und sie auch in Screenshots unkenntlich machen.
 
 Die App liefert keine Sender, Filme, Serien oder IPTV-Zugangsdaten mit. Dieses Repository enthält keinen Quellcode, keine privaten Schlüssel, keine Tokens und keine Nutzerkonfigurationen.
