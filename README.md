@@ -2,7 +2,7 @@
 
 Dieses öffentliche Repository dient ausschließlich der Verteilung freigegebener **Windows-Installationsdateien (`.exe`, x64)**, des Update-Manifests (`windows-update.json`) und der zugehörigen Prüfsummen (`SHA256SUMS`). Der Quellcode bleibt strikt privat.
 
-**Ersteinrichtung läuft: Es wurde noch kein produktives Windows-Release veröffentlicht.** Sobald ein Release freigegeben ist, erscheint es unter [Releases](https://github.com/Mitch-09/MiNiPlayer-Windows-Releases/releases).
+**Aktuelle Version:** [Neuestes Release herunterladen](https://github.com/Mitch-09/MiNiPlayer-Windows-Releases/releases/latest). Alle bisherigen Versionen stehen unter [Releases](https://github.com/Mitch-09/MiNiPlayer-Windows-Releases/releases).
 
 ## Installation unter Windows 10 / 11 (x64)
 
