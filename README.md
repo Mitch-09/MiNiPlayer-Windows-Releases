@@ -8,10 +8,13 @@ Dieses öffentliche Repository dient ausschließlich der Verteilung freigegebene
 
 MiNi Player ist ein Player für deine eigene IPTV-Quelle (Xtream-Zugang mit Server-URL, Benutzername und Passwort).
 
-- **Live-TV:** Senderliste, Favoriten und Programmübersicht (EPG), auf Wunsch mit eigener XMLTV-URL
-- **Filme und Serien:** Kataloge mit Beschreibung, Laufzeit und Trailern, soweit deine Quelle sie liefert
+- **Live-TV:** Senderliste, Favoriten und TV-Programm
+- **Filme und Serien:** Kataloge mit Beschreibung, Laufzeit und Trailern, soweit deine Quelle sie liefert, sortierbar nach Titel, Bewertung, Jahr und mehr
 - **Weiterschauen:** angefangene Titel fortsetzen oder von vorn starten
 - **Startseite:** Empfehlungen, Lieblingssender und zuletzt Gesehenes auf einen Blick
+- **Sprache:** Oberfläche auf Deutsch oder Englisch, Inhalte deiner Sprache zuerst oder ausschließlich
+- **Bedienung:** mit der Maus oder nur mit Pfeiltasten und Enter, Schrift und Bilder auf Wunsch größer
+- **Im Player:** Tonspur und Untertitel wählen, spulen, Sleep-Timer
 - **Updates:** direkt in der App
 
 Was sich in den einzelnen Versionen geändert hat, steht unter [Releases](https://github.com/Mitch-09/MiNiPlayer-Windows-Releases/releases).
@@ -23,7 +26,13 @@ Was sich in den einzelnen Versionen geändert hat, steht unter [Releases](https:
 - Hinweis zu **Windows SmartScreen**: Solange kein kostenpflichtiges Code-Signing-Zertifikat hinterlegt ist, kann Windows SmartScreen beim ersten Start warnen („Weitere Informationen“ → „Trotzdem ausführen“), sofern die Prüfsumme übereinstimmt.
 - Die Installation erfolgt standardmäßig pro Benutzer in `%LOCALAPPDATA%\Programs\MiNiPlayer` (kein Java erforderlich, Laufzeitumgebung ist gebündelt).
 - Lokale App-Daten, Cache und verschlüsselte Zugangsdaten liegen getrennt in `%LOCALAPPDATA%\MiNiPlayer` und bleiben bei Updates erhalten.
-- Spätere Updates: **Einstellungen → Über MiNi Player → Nach Updates suchen**. Downloads werden lokal per SHA-256 geprüft und erst nach ausdrücklicher Bestätigung gestartet.
+- Spätere Updates: **Einstellungen → Über & Updates → Nach Updates suchen**. Downloads werden lokal per SHA-256 geprüft und erst nach ausdrücklicher Bestätigung gestartet.
+
+## Erster Start
+
+1. Sprache wählen.
+2. Serveradresse, Benutzername und Passwort eintragen. Du bekommst sie von deinem Anbieter, die App speichert sie verschlüsselt auf deinem PC.
+3. Kurz warten, bis Sender, Filme und Serien geladen sind. Danach gleicht die App sie einmal täglich selbst ab.
 
 ## Prüfsumme kontrollieren
 
@@ -50,6 +59,8 @@ Stimmen die Werte nicht überein, den Installer **nicht starten**, sondern lösc
 
 Fehler bitte über das [Fehlerformular](https://github.com/Mitch-09/MiNiPlayer-Windows-Releases/issues/new?template=fehler.yml) melden (GitHub-Konto erforderlich).
 
+Hilfreich ist der Text aus **Einstellungen → Erweitert → Diagnose kopieren**. Er enthält weder Serveradresse noch Zugangsdaten.
+
 **Achtung:** Meldungen sind öffentlich. Keine Server-URLs, Benutzernamen, Passwörter oder Stream-Links posten und sie auch in Screenshots unkenntlich machen.
 
-Die App liefert keine Sender, Filme, Serien oder IPTV-Zugangsdaten mit. Dieses Repository enthält keinen Quellcode, keine privaten Schlüssel, keine Tokens und keine Nutzerkonfigurationen.
+Die App liefert keine Sender, Filme, Serien oder IPTV-Zugangsdaten mit. Welche freien Bausteine sie nutzt, steht unter **Einstellungen → Erweitert → Lizenzen anzeigen** und im Programmordner in `THIRD_PARTY_NOTICES.md`. Dieses Repository enthält keinen Quellcode, keine privaten Schlüssel, keine Tokens und keine Nutzerkonfigurationen.

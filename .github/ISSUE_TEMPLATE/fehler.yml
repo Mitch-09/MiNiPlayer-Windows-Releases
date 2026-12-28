@@ -10,7 +10,7 @@ body:
     id: version
     attributes:
       label: Version von MiNi Player
-      description: Zu finden unter Einstellungen → Über MiNi Player.
+      description: Zu finden unter Einstellungen → Über & Updates.
       placeholder: z. B. 0.4.6
     validations:
       required: true
