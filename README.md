@@ -63,4 +63,8 @@ Hilfreich ist der Text aus **Einstellungen → Erweitert → Diagnose kopieren**
 
 **Achtung:** Meldungen sind öffentlich. Keine Server-URLs, Benutzernamen, Passwörter oder Stream-Links posten und sie auch in Screenshots unkenntlich machen.
 
-Die App liefert keine Sender, Filme, Serien oder IPTV-Zugangsdaten mit. Welche freien Bausteine sie nutzt, steht unter **Einstellungen → Erweitert → Lizenzen anzeigen** und im Programmordner in `THIRD_PARTY_NOTICES.md`. Dieses Repository enthält keinen Quellcode, keine privaten Schlüssel, keine Tokens und keine Nutzerkonfigurationen.
+## Rechte und Inhalte
+
+© 2026 Mitch-09. Alle Rechte vorbehalten. Die enthaltenen freien Bausteine stehen unter ihren eigenen Lizenzen.
+
+Die App liefert keine Sender, Filme, Serien oder IPTV-Zugangsdaten mit. Senderlogos und das TV-Programm lädt sie von deinem Anbieter oder aus öffentlichen Quellen im Internet. Namen und Logos der Sender gehören ihren jeweiligen Inhabern. Welche freien Bausteine die App nutzt, steht unter **Einstellungen → Erweitert → Lizenzen anzeigen** und im Programmordner in `THIRD_PARTY_NOTICES.md`. Dieses Repository enthält keinen Quellcode, keine privaten Schlüssel, keine Tokens und keine Nutzerkonfigurationen.

@@ -1,0 +1,26 @@
+# Dieses Repository enthält nur Texte. Installer gehören in die Releases, nicht in Git.
+*.exe
+*.zip
+
+# Zugangsdaten, Schlüssel und Nutzerdaten
+.env
+.env.*
+credentials.bin
+settings.json
+*.db
+*.db-shm
+*.db-wal
+*.key
+*.pem
+*.pfx
+*.p12
+*.jks
+*.keystore
+*private-key*
+
+# System und Editoren
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
